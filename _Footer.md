@@ -1,1 +1,1 @@
-footer
+MIT License.
